@@ -113,7 +113,7 @@ footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);color:#
 <main>
 <section class="hero" id="inicio" style="margin-top:0">
   <h1>Mercado Orbital API</h1>
-  <p>Una API pública con el catálogo de piezas para construir naves: cascos, motores, alas y armas, cada una con sus estadísticas y su imagen. Tu app pide los datos, los recibe en JSON y los muestra donde quiera.</p>
+  <p>Una API pública con el catálogo de piezas para construir naves: chasis, cascos, motores, alas y armas, cada una con sus estadísticas y su imagen. Tu app pide los datos, los recibe en JSON y los muestra donde quiera.</p>
   <div class="chips">
     <span class="chip ok">Estado: en línea</span>
     <span class="chip">REST + JSON</span>
@@ -140,7 +140,7 @@ footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);color:#
       <pre data-pane="js"><span class="k">const</span> response = <span class="k">await</span> fetch(<span class="s">`${URL_API}/piezas.json`</span>);
 <span class="k">if</span> (!response.ok) <span class="k">throw new</span> Error(<span class="s">"La API respondió "</span> + response.status);
 <span class="k">const</span> piezas = <span class="k">await</span> response.json();
-console.log(piezas.length); <span class="c">// 12</span></pre>
+console.log(piezas.length); <span class="c">// 15</span></pre>
       <pre data-pane="react" hidden><span class="k">const</span> [piezas, setPiezas] = useState([]);
 <span class="k">const</span> [error, setError] = useState(<span class="s">""</span>);
 
@@ -164,7 +164,7 @@ useEffect(() =&gt; {
     </li>
     <li>
       <h4>Prueba que responde</h4>
-      <p>Abre la consola de tu navegador o usa la sección <a href="#probar">Probar en vivo</a> de esta página. Si ves 12 piezas, estás conectado.</p>
+      <p>Abre la consola de tu navegador o usa la sección <a href="#probar">Probar en vivo</a> de esta página. Si ves 15 piezas, estás conectado.</p>
     </li>
   </ol>
 </section>
@@ -176,7 +176,7 @@ useEffect(() =&gt; {
   <div class="ep">
     <header><span class="m">GET</span><span class="path">/piezas.json</span></header>
     <div class="body">
-      <p>Devuelve el catálogo completo: un arreglo con las 12 piezas.</p>
+      <p>Devuelve el catálogo completo: un arreglo con las 15 piezas.</p>
       <pre><span class="c">curl</span> https://mercado-orbital-api.vercel.app/piezas.json</pre>
       <h3>Respuesta 200 · application/json</h3>
       <pre id="sample">[
@@ -216,7 +216,7 @@ https://mercado-orbital-api.vercel.app/img/piezas/motor-carga.webp</pre>
     <tbody>
       <tr><td>id</td><td class="t">string</td><td>Identificador único. Sirve como <code>key</code> al pintar listas y para armar la ruta de la imagen.</td></tr>
       <tr><td>nombre</td><td class="t">string</td><td>Nombre comercial de la pieza.</td></tr>
-      <tr><td>categoria</td><td class="t">string</td><td>Una de: <code>casco</code>, <code>motor</code>, <code>alas</code>, <code>arma</code>.</td></tr>
+      <tr><td>categoria</td><td class="t">string</td><td>Una de: <code>chasis</code>, <code>casco</code>, <code>motor</code>, <code>alas</code>, <code>arma</code>.</td></tr>
       <tr><td>clase</td><td class="t">string</td><td>Una de: <code>exploradora</code>, <code>carga</code>, <code>combate</code>.</td></tr>
       <tr><td>ataque</td><td class="t">number</td><td>Potencia ofensiva de la pieza.</td></tr>
       <tr><td>velocidad</td><td class="t">number</td><td>Aporte a la velocidad de la nave.</td></tr>
@@ -225,7 +225,7 @@ https://mercado-orbital-api.vercel.app/img/piezas/motor-carga.webp</pre>
       <tr><td>imagen</td><td class="t">string</td><td>Ruta relativa a la imagen, por ejemplo <code>img/piezas/casco-exploradora.webp</code>.</td></tr>
     </tbody>
   </table>
-  <p class="lead">El catálogo tiene 4 categorías por 3 clases: 12 piezas, una por cada combinación.</p>
+  <p class="lead">El catálogo tiene 5 categorías por 3 clases: 15 piezas, una por cada combinación.</p>
 </section>
 
 <section id="respuestas">
@@ -257,7 +257,7 @@ https://mercado-orbital-api.vercel.app/img/piezas/motor-carga.webp</pre>
     <div class="row">
       <select id="filtro" aria-label="Filtrar por categoría">
         <option value="">Todas las categorías</option>
-        <option>casco</option><option>motor</option><option>alas</option><option>arma</option>
+        <option>chasis</option><option>casco</option><option>motor</option><option>alas</option><option>arma</option>
       </select>
       <button class="go" id="enviar">Enviar petición</button>
       <span class="stat" id="stat">Sin enviar</span>
@@ -268,7 +268,7 @@ https://mercado-orbital-api.vercel.app/img/piezas/motor-carga.webp</pre>
 
 <section id="catalogo">
   <h2><small>06</small>Catálogo</h2>
-  <p class="lead">Las 12 piezas que devuelve la API, leídas en este momento.</p>
+  <p class="lead">Las 15 piezas que devuelve la API, leídas en este momento.</p>
   <div class="grid" id="grid"><span class="stat">Cargando...</span></div>
 </section>
 
