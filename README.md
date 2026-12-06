@@ -16,7 +16,7 @@ Categorías: `chasis`, `casco`, `motor`, `alas`, `arma`. Clases: `exploradora` (
 
 ## Imágenes: son placeholder
 
-Las 15 imágenes de `img/piezas/` son bloques de color con el id escrito. Se reemplazan por las definitivas con el mismo nombre de archivo (se llaman igual que el `id`, por ejemplo `casco-exploradora.webp`), 512x512, fondo transparente, `.webp`. No hay que tocar el JSON.
+Las 15 imágenes de `img/piezas/` son las definitivas (pixel art, 512x512, fondo transparente, `.webp`). Se llaman igual que el `id` de la pieza, por ejemplo `casco-exploradora.webp`.
 
 ## Publicar en Vercel
 
