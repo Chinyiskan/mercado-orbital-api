@@ -14,7 +14,7 @@ Sitio estático con JSON puro. Sirve las 15 piezas del Constructor de naves (Mer
 
 Categorías: `chasis`, `casco`, `motor`, `alas`, `arma`. Clases: `exploradora` (velocidad), `carga` (blindaje), `combate` (ataque). Cada combinación categoría + clase existe una vez, y el `id` es `<categoria>-<clase>`.
 
-## Imágenes: son placeholder
+## Imágenes
 
 Las 15 imágenes de `img/piezas/` son las definitivas (pixel art, 512x512, fondo transparente, `.webp`). Se llaman igual que el `id` de la pieza, por ejemplo `casco-exploradora.webp`.
 
